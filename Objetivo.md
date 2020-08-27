@@ -1,0 +1,1 @@
+O objetivo desse projeto é criar um programa de automação para caixa comportamental de ratos.
