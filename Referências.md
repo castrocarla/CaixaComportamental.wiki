@@ -1,0 +1,2 @@
+SANTOS, Ivonaldo Reis. Caixa de Skinner. Disponível em: https://siteantigo.portaleducacao.com.br/conteudo/artigos/conteudo/skinner/58476. Acesso em:27 agosto. 2020.
+Wong CC, Ramanathan DS, Gulati T, Won SJ, Ganguly K. An automated behavioral box to assess forelimb function in rats. J Neurosci Methods. 2015;246:30-37. doi:10.1016/j.jneumeth.2015.03.008
