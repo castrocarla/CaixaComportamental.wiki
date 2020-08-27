@@ -1,0 +1,1 @@
+O pesquisador Skinner em 1932 viu a necessidade de estudar o comportamento de condicionamento operante de alguns animais então ele criou uma caixa. Nessa caixa fechada é colocado uma animal, geralmente ratos ou camundongos, essa caixa possui alavancas ou botões que se o animal fizer a atividade proposta de forma correta ele recebe uma recompensa.  
